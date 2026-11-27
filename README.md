@@ -108,3 +108,10 @@ OmaQ keeps one codebase and all security-relevant changes public and reviewable.
 ## License
 
 The QML plugin is licensed under the [MIT License](LICENSE.MIT). OmaQ's helper source is GPL-3.0-or-later; the distributed helper binary is [GPL-3.0-only](LICENSE.GPL-3) because it also links to `libsignal-protocol-c`. See [Third-party components](THIRD_PARTY.md) for dependency and asset licenses.
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/OmaQ**](https://github.com/HANCORE-linux/OmaQ), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the GNU General Public License v3.0 — see `LICENSE.GPL-3`. This copy differs from the original only by this credits section. The full original commit history is kept.
